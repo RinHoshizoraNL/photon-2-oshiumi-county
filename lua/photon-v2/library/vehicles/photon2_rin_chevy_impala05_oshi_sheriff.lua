@@ -20,6 +20,8 @@ VEHICLE.SubMaterials = {
 
 local sequence = Photon2.SequenceBuilder.New
 
+local trimringx		= 6.3
+
 VEHICLE.Equipment = {
 	{
 		Category = "Livery",
@@ -176,6 +178,37 @@ VEHICLE.Equipment = {
 				Option = "Steelies",
 				BodyGroups = {
 					{ BodyGroup = "rim options", Value = 1 },
+				},
+				Props = {
+					{
+						Name = "@wheels",
+						Model = "models/anemolis/vehicle_wheels/anemolis_cvpi10_beautyrings.mdl",
+						Position = Vector( 0, 0, 0 ),
+						Angles = Angle( 0, 0, 0 ),
+						Scale = 1,
+						Bones = {
+							["bone_wheel_front_left"] = {
+								Position = Vector( trimringx, 0, 0 ),
+								Angles = Angle( 0, 0, 0 ),
+								Follow = { Attachment = "wheel_fl" }
+							},
+							["bone_wheel_front_right"] = { 
+								Position = Vector( trimringx, 0, 0 ),
+								Angles = Angle( 0, 0, 0 ),
+								Follow = { Attachment = "wheel_fr" }
+							},
+							["bone_wheel_rear_left"] = { 
+								Position = Vector( trimringx, 0, 0 ),
+								Angles = Angle( 0, 0, 0 ),
+								Follow = { Attachment = "wheel_rl" }
+							},
+							["bone_wheel_rear_right"] = { 
+								Position = Vector( trimringx, 0, 0 ),
+								Angles = Angle( 0, 0, 0 ),
+								Follow = { Attachment = "wheel_rr" }
+							}
+						}
+					}	
 				},
 			},
 		}

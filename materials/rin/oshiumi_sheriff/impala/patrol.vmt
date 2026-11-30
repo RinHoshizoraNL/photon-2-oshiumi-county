@@ -1,6 +1,6 @@
 "VertexLitGeneric"
 {
-	"$basetexture" "rin/oshiumi_sheriff/charger06/command_slick"
+	"$basetexture" "rin/oshiumi_sheriff/impala/patrol"
     "$bumpmap" "sentry/shared/skin_nm"
 	
     "$envmap" "env_cubemap"

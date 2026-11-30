@@ -346,23 +346,6 @@ VEHICLE.Equipment = {
 		}
 	},
 	{
-		Category = "Wheels",
-		Options = {
-			{
-				Option = "Steelies",
-				BodyGroups = {
-					{ BodyGroup = "hubcaps", Value = 1 },
-				},
-			},
-            {
-				Option = "Steelies missing center caps",
-				BodyGroups = {
-					{ BodyGroup = "hubcaps", Value = 2 },
-				},
-			},
-		}
-	},
-	{
 		Category = "Rain Guards",
 		Options = {
 			{
@@ -474,6 +457,17 @@ VEHICLE.Equipment = {
 					}
 				}
 			}
+		}
+	},
+	{
+		Category = "Wheels",
+		Options = {
+			{
+				Option = "Steelies",
+				BodyGroups = {
+					{ BodyGroup = "hubcaps", Value = 1 },
+				}
+			},
 		}
 	},
 }

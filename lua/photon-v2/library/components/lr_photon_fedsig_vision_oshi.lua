@@ -695,10 +695,28 @@ COMPONENT.Segments = {
 			[21] = "81 79",
 			[22] = "78 80 81 79",
 			[23] = "82 83",
-
+            --TURNSIGNALS
 			[24] = "78",
 			[25] = "79",
 			[26] = "78 79",
+			--SIGNALMASTER OCSO LEFT/RIGHT
+			[27] = "79",
+			[28] = "79 81",
+			[29] = "79 81 83",
+			[30] = "79 81 83 82",
+			[31] = "79 81 83 82 80",
+			[32] = "79 81 83 82 80 78",
+			[33] = "81 83 82 80 78",
+			[34] = "83 82 80 78",
+			[35] = "82 80 78",
+			[36] = "80 78",
+			[37] = "78",
+			--SIGNALMASTER OCSO SPLIT
+			[38] = "82 83",
+			[39] = "80 82 83 81",
+			[40] = "78 80 82 83 81 79",
+			[41] = "78 80 81 79",
+			[42] = "78 79",
 		},
 		Sequences = {
 			DEBUG = { 1 },
@@ -707,9 +725,9 @@ COMPONENT.Segments = {
 			STAGE2 = sequence():Alternate(20,21,9),
 			STAGE3 = sequence():Alternate(22,23,7),
 
-			LEFT = sequence():Add( 12, 11, 10, 9, 8, 7 ):Stretch( 5 ):Add( 0 ):Hold( 5 ),
-			RIGHT = sequence():Add( 2, 3, 4, 5, 6, 7 ):Stretch( 5 ):Add( 0 ):Hold( 5 ),
-			CENOUT = sequence():Add( 13, 14, 15 ):Stretch( 7 ):Add( 0 ):Hold( 6 ),
+			LEFT = sequence():Add( 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37 ):Stretch( 5 ):Add( 0 ):Hold( 5 ),
+			RIGHT = sequence():Add( 37, 36, 35, 34, 33, 32, 31, 30, 29, 28, 27 ):Stretch( 5 ):Add( 0 ):Hold( 5 ),
+			CENOUT = sequence():Add( 38, 39, 40, 41, 42 ):Stretch( 5 ):Add( 0 ):Hold( 5 ),
 
 			SIGLEFT = sequence():Alternate(24,0,8),
 			SIGRIGHT = sequence():Alternate(25,0,8),

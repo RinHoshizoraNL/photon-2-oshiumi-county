@@ -153,7 +153,8 @@ COMPONENT.Segments = {
 		Sequences = {
 			["ON"] = { 1 },
 			["MODE1"] = sequence():Add( 14,0,0,14,0,0,15,0,0,15,0,0 ):SetTiming( 1/31 ),
-			["MODE2"] = sequence():Add( 12,0,0,12,0,0,13,0,0,13,0,0 ):SetTiming( 1/30 )
+			["LED_MODE1"] = sequence():Alternate(13,12,6),
+			["LED_MODE2"] = sequence():QuadFlash( 13, 12 ):SetTiming( 1/20 ),
 		},
 	},
 	Center = {
@@ -165,6 +166,29 @@ COMPONENT.Segments = {
 		Sequences = {
 			["ON"] = { 1 },
 			["MODE3"] = sequence():Add( 0, 0, 2, 0, 2, 0, 2, 0, 0, 3, 0, 3, 0, 3 ):SetTiming( 1/31 )
+		},
+	},
+	LED_Blues = {
+		Frames = {
+			[1] = "3:B 4:B",
+			[2] = "4:B",
+		},
+		Sequences = {
+			["ON"] = { 1 },
+			["LED_MODE3"] = sequence():QuadFlash( 1, 0 ):SetTiming( 1/20 ),
+		},
+	},
+	LED_Reds = {
+		Frames = {
+			[1] = "1 2",
+			[2] = "5 6 7 8",
+			[3] = "1 2 5 6",
+			[4] = "7 8",
+		},
+		Sequences = {
+			["LED_MODE1"] = sequence():Alternate(2,1,6),
+			["LED_MODE2"] = sequence():QuadFlash( 2, 1 ):SetTiming( 1/20 ),
+			["LED_MODE3"] = sequence():QuadFlash( 4, 3 ):SetTiming( 1/20 ),
 		},
 	},
 	Corners = {
@@ -198,6 +222,9 @@ COMPONENT.Segments = {
 
 COMPONENT.Inputs = {
 	["Emergency.Warning"] = {
+		["MODE1"] = {
+			["All"] = "MODE1",
+		},
 		["MODE2"] = {
 			["All"] = "MODE1",
 		},
