@@ -42,6 +42,20 @@ VEHICLE.Equipment = {
 					}
 				}
 			},
+			{
+				Option = "Supervisor",
+				SubMaterials = {
+					{ Id = 19, Material = "rin/oshiumi_sheriff/impala/supervisor" }
+				},
+				Props = {
+					{
+						Inherit = "@front_plate",
+						SubMaterials = {
+							[1] = "rin/oshiumi_sheriff/props/plates/plate_credit",
+						}
+					},
+				}
+			},
 		}
 	},
 	{
