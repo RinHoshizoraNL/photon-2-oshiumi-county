@@ -255,7 +255,7 @@ COMPONENT.VirtualOutputs = {
 }
 
 COMPONENT.Inputs = {
-	["Virtual.Warning+Brake"] = {
+	["Vehicle.Brake"] = {
 		["BRAKE"] = {
 			WACBrake = "BRAKE"
 		}

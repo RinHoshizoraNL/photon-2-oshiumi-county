@@ -214,6 +214,41 @@ VEHICLE.Equipment = {
 					},
 				},
 			},
+			{
+				Option = "80's Retro",
+				SubMaterials = {
+					{ Id = 4, Material = "rin/oshiumi_sheriff/charger15/anniversary" }
+				},
+				BodyGroups = {
+					{ BodyGroup = "pushbar", Value = 0 }
+				},
+				Props = {
+					{
+						Inherit = "@front_plate",
+						SubMaterials = {
+							[1] = "rin/oshiumi_sheriff/props/plates/plate_credit",
+						}
+					},
+					{
+						Inherit = "@glass",
+						SubMaterials = {
+							[0] = "rin/oshiumi_sheriff/charger15/glass_retro",
+						}
+					}
+				},
+				Components = {
+					{
+						Inherit = "@grille_mpower",
+						Position = Vector( -12, 115.2, 34.45 ),
+						Angles = Angle( 0, 96, 1 ),
+					},
+					{
+						Inherit = "@grille_mpower",
+						Position = Vector( 12, 115.2, 34.45 ),
+						Angles = Angle( 0, 82, -1 ),
+					},
+				},
+			},
 		}
 	},
 	{
