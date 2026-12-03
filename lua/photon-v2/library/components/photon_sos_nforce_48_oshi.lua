@@ -236,7 +236,19 @@ COMPONENT.Segments = {
 		Sequences = {
 			["BRAKE"] = { 1 }
 		}
-	}
+	},
+	Signal = {
+		Frames = {
+			[1] = "[A] 20",
+			[2] = "[A] 19",
+			[3] = "[A] 19 20"
+ 		},
+		Sequences = {
+			SIGLEFT = sequence():Alternate(2,0,10),
+			SIGRIGHT = sequence():Alternate(1,0,10),
+			HAZARD = sequence():Alternate(3,0,10),
+		}
+	},
 }
 
 COMPONENT.InputPriorities = {
@@ -290,13 +302,13 @@ COMPONENT.Inputs = {
 	},
 	["Vehicle.Signal"] = {
 		["LEFT"] = {
-			Traffic = "SIGLEFT",
+			Signal = "SIGLEFT",
 		},
 		["RIGHT"] = {
-			Traffic = "SIGRIGHT",
+			Signal = "SIGRIGHT",
 		},
 		["HAZARD"] = {
-			Traffic = "HAZARD",
+			Signal = "HAZARD",
 		}
 	},
 }

@@ -177,11 +177,11 @@ VEHICLE.Equipment = {
 									["foot_r"] = { Vector( 2.4, 0, 0 ), Angle(), 1 }
 						},
 						Segments = {
-							Traffic = {
+							Signal = {
 								Sequences = {
-									SIGLEFT16 = sequence():Alternate(11,0,8),
+									SIGLEFT16 = sequence():Alternate(2,0,8),
 			                        SIGRIGHT16 = sequence():Alternate(1,0,8),
-			                        HAZARD16 = sequence():Alternate(16,0,8),
+			                        HAZARD16 = sequence():Alternate(3,0,8),
 								}
 							},
 						},
@@ -191,13 +191,13 @@ VEHICLE.Equipment = {
 							},
 							["Vehicle.Signal"] = {
 								["LEFT"] = { 
-									Traffic = "SIGLEFT16",
+									Signal = "SIGLEFT16",
 								},
 								["RIGHT"] = { 
-									Traffic = "SIGRIGHT16",
+									Signal = "SIGRIGHT16",
 								},
 								["HAZARD"] = { 
-									Traffic = "HAZARD16",
+									Signal = "HAZARD16",
 								},
 							},
 						},
