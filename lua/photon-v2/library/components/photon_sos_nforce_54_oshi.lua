@@ -53,7 +53,7 @@ COMPONENT.SubMaterials = {
 	[3] = Domes.Black,
 	[4] = Domes.Black,
 	[8] = Domes.Black,
-	[10] = "photon/common/matte_dark",
+	--[10] = "photon/common/matte_dark",
 }
 
 COMPONENT.ElementStates = {

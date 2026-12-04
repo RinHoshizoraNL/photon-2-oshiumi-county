@@ -44,7 +44,7 @@ VEHICLE.Equipment = {
 							["RearFlashersOCSO"] = {
 								Frames = {
 									[1] = "[R] 9 10",
-									[2] = "[W] 11 12",
+									[2] = "[B] 11 12",
 								},
 								Sequences = {
 									STAGE3 = sequence():QuadFlash( 2, 1 ):SetTiming( 1/20 ),
@@ -333,34 +333,17 @@ VEHICLE.Equipment = {
 		}
 	},
 	{
-		Category = "Spotlights",
+		Category = "Spotlight",
 		Options = {
 			{
-				Option = "Spotlights",
+				Option = "Spotlight",
 				Components = {
 					{
 						Component = "photon_golight_2000gt",
-						Position = Vector( -11.6, -47.7, 96.3 ),
+						Position = Vector( 0, -47.7, 96.3 ),
 						Angles = Angle( 0, 0, 0 ),
 						Scale = 1,
 						Color = Color(0, 0, 0),
-						Inputs = {
-							["Emergency.SceneRight"] = {
-								["ON"] = {},
-							},
-						},
-					},
-					{
-						Component = "photon_golight_2000gt",
-						Position = Vector( 11.6, -47.7, 96.3 ),
-						Angles = Angle( 0, 0, 0 ),
-						Scale = 1,
-						Color = Color(0, 0, 0),
-						Inputs = {
-							["Emergency.SceneLeft"] = {
-								["ON"] = {},
-							},
-						},
 					},
 				}
 			}

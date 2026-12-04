@@ -228,8 +228,11 @@ VEHICLE.Equipment = {
 								}
 							},
 							ReverseFlasher = {
+								Frames = {
+									[6] = "[B] RevL RevR",
+								},
 								Sequences = {
-									STAGE3 = sequence():QuadFlash( 5, 0 ):SetTiming( 1/20 ),
+									STAGE3 = sequence():QuadFlash( 6, 0 ):SetTiming( 1/20 ),
 								}
 							},
 							TailFlasher = {
