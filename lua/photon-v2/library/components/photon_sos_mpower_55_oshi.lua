@@ -353,7 +353,7 @@ COMPONENT.Segments = {
 	},
 	DVI_Rear = {
 		Frames = {
-			[0] = "[~R*0.3] Pri_8 Pri_18 Pri_19 Sec_8 Sec_18 Sec_19 Cen_8 Cen_18 Cen_19 Pri_14 Pri_23 Pri_24 Sec_14 Sec_23 Sec_24 Cen_14 Cen_23 Cen_24 [~B*0.3] Pri_9 Pri_10 Pri_12 Pri_13 Sec_9 Sec_10 Sec_12 Sec_13 Cen_9 Cen_10 Cen_12 Cen_13",
+			[0] = "[~R*0.5] Pri_8 Pri_18 Pri_19 Sec_8 Sec_18 Sec_19 Cen_8 Cen_18 Cen_19 Pri_14 Pri_23 Pri_24 Sec_14 Sec_23 Sec_24 Cen_14 Cen_23 Cen_24 [~B*0.3] Pri_9 Pri_10 Pri_12 Pri_13 Sec_9 Sec_10 Sec_12 Sec_13 Cen_9 Cen_10 Cen_12 Cen_13",
 			[1] = "[~R] Pri_8 Pri_18 Pri_19 Sec_8 Sec_18 Sec_19 Cen_8 Cen_18 Cen_19 Pri_14 Pri_23 Pri_24 Sec_14 Sec_23 Sec_24 Cen_14 Cen_23 Cen_24",
 			[2] = "[~B] Pri_9 Pri_10 Pri_12 Pri_13 Sec_9 Sec_10 Sec_12 Sec_13 Cen_9 Cen_10 Cen_12 Cen_13",
 		},
@@ -363,7 +363,7 @@ COMPONENT.Segments = {
 	},
 	DVI_Front = {
 		Frames = {
-			[0] = "[~R*0.3] Pri_3 Pri_4 Pri_5 Sec_3 Sec_4 Sec_5 Cen_3 Cen_4 Cen_5 Pri_1 Pri_17 Pri_22 Pri_7 Pri_15 Pri_16 Pri_20 Pri_21 Sec_1 Sec_17 Sec_22 Sec_7 Sec_15 Sec_16 Sec_20 Sec_21 Cen_1 Cen_17 Cen_22 Cen_7 Cen_15 Cen_16 Cen_20 Cen_21",
+			[0] = "[~R*0.5] Pri_3 Pri_4 Pri_5 Sec_3 Sec_4 Sec_5 Cen_3 Cen_4 Cen_5 Pri_1 Pri_17 Pri_22 Pri_7 Pri_15 Pri_16 Pri_20 Pri_21 Sec_1 Sec_17 Sec_22 Sec_7 Sec_15 Sec_16 Sec_20 Sec_21 Cen_1 Cen_17 Cen_22 Cen_7 Cen_15 Cen_16 Cen_20 Cen_21",
 			[1] = "[~R] Pri_1 Pri_17 Pri_22 Pri_7 Pri_15 Pri_16 Pri_20 Pri_21 Sec_1 Sec_17 Sec_22 Sec_7 Sec_15 Sec_16 Sec_20 Sec_21 Cen_1 Cen_17 Cen_22 Cen_7 Cen_15 Cen_16 Cen_20 Cen_21",
 			[2] = "[~R] Pri_3 Pri_4 Pri_5 Sec_3 Sec_4 Sec_5 Cen_3 Cen_4 Cen_5",
 		},

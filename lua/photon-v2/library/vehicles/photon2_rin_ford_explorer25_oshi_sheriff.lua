@@ -18,7 +18,7 @@ VEHICLE.Equipment = {
 			{
 				Option = "Patrol",
 				SubMaterials = {
-					{ Id = 24, Material = "rin/oshiumi_sheriff/explorer20/patrol" }
+					{ Id = 24, Material = "rin/oshiumi_sheriff/explorer25/patrol" }
 				},
 				Props = {
 				    {
@@ -47,11 +47,11 @@ VEHICLE.Equipment = {
 							},
 							DVI = {
 								Frames = {
-									["0"] = "[~R*0.5] 1",
-									["1"] = "1:~R",
+									[0] = "[~R*0.5] 1",
+									[1] = "1:~R",
 								},
 								Sequences = {
-									["ON"] = sequence():Sequential(0, 1):Stretch(10)
+									["ON"] = sequence():Sequential(0, 1):Stretch(10),
 								}
 							},
 						},
@@ -77,7 +77,7 @@ VEHICLE.Equipment = {
 			{
 				Option = "Highway Patrol",
 				SubMaterials = {
-					{ Id = 24, Material = "rin/oshiumi_sheriff/explorer20/highway" }
+					{ Id = 24, Material = "rin/oshiumi_sheriff/explorer25/highway" }
 				},
 				Props = {
 				    {
@@ -113,8 +113,16 @@ VEHICLE.Equipment = {
 						Segments = {
 							Light = {
 								Sequences = {
-									["STAGE3"] = sequence():QuadFlash( 1, 0 ):SetTiming( 1/20 ),
-									["SLOW"] = { 1,1,1,1,0,0,0,0 },
+									["STAGE3"] = sequence():QuadFlash( 0, 1 ):SetTiming( 1/20 ),
+								}
+							},
+							DVI = {
+								Frames = {
+									[0] = "[~R*0.5] 1",
+									[1] = "1:~R",
+								},
+								Sequences = {
+									["ON"] = sequence():Sequential(0, 1):Stretch(10),
 								}
 							},
 						},
@@ -122,7 +130,7 @@ VEHICLE.Equipment = {
 							["Emergency.Warning"] = {
 								["MODE1"] = {},
 								["MODE2"] = {
-									Light = "SLOW"
+									DVI = "ON"
 								},
 								["MODE3"] = {
 									Light = "STAGE3"
@@ -140,7 +148,7 @@ VEHICLE.Equipment = {
 			{
 				Option = "Supervisor",
 				SubMaterials = {
-					{ Id = 24, Material = "rin/oshiumi_sheriff/explorer20/supervisor" }
+					{ Id = 24, Material = "rin/oshiumi_sheriff/explorer25/supervisor" }
 				},
 				Props = {
 				    {
@@ -166,7 +174,7 @@ VEHICLE.Equipment = {
 			{
 				Option = "Command",
 				SubMaterials = {
-					{ Id = 24, Material = "rin/oshiumi_sheriff/explorer20/command" }
+					{ Id = 24, Material = "rin/oshiumi_sheriff/explorer25/command" }
 				},
 				Props = {
 				    {
@@ -192,7 +200,7 @@ VEHICLE.Equipment = {
 			{
 				Option = "Recruitment",
 				SubMaterials = {
-					{ Id = 24, Material = "rin/oshiumi_sheriff/explorer20/recruitment" }
+					{ Id = 24, Material = "rin/oshiumi_sheriff/explorer25/recruitment" }
 				},
 				Props = {
 				    {
@@ -215,6 +223,61 @@ VEHICLE.Equipment = {
 					},
 				},
 			},
+		}
+	},
+	{
+		Category = "Lighting",
+		Options = {
+			{
+				Option = "Default",
+				Components = {
+					{
+						Component = "photon_standard_sgmfpiu25",
+						Segments = {
+							Fog = {
+								Frames = {
+									[1] = "[R] 22 24 23 25",
+								},
+								Sequences = {
+									STAGE3 = sequence():QuadFlash( 1, 0 ):SetTiming( 1/20 ),
+									SLOW = { 1,1,1,1,0,0,0,0 },
+								}
+							},
+							ReverseFlasher = {
+								Frames = {
+									[6] = "[B] RevL RevR",
+								},
+								Sequences = {
+									STAGE3 = sequence():QuadFlash( 6, 0 ):SetTiming( 1/20 ),
+								}
+							},
+							TailFlasher = {
+								Frames = {
+									[1] = "TailL TailR",
+								},
+								Sequences = {
+									STAGE3 = sequence():QuadFlash( 0, 1 ):SetTiming( 1/20 ),
+								}
+							},
+						},
+						Inputs = {
+							["Emergency.Warning"] = {
+								["MODE1"] = {},
+								["MODE2"] = {},
+								["MODE3"] = {
+									HighBeamL = "WIGWAG",
+			                        HighBeamR = "WIGWAG",
+			                        HeadlightL = "WIGWAG",
+			                        HeadlightR = "WIGWAG",
+									Fog = "STAGE3",
+									ReverseFlasher = "STAGE3",
+									TailFlasher = "STAGE3",
+								}
+							}
+						}
+					}
+				}
+			}
 		}
 	},
 	{
@@ -279,6 +342,9 @@ VEHICLE.Equipment = {
 						Position = Vector( 0.0, -15, 87.0 ),
 						Angles = Angle( 0, -90, 0 ),
 						Scale = 1.03,
+						BodyGroups = {
+							["stealth"] = 1,
+						},
 						Inputs = {
 							["Vehicle.Brake"] = {
 								["BRAKE"] = {}
@@ -308,7 +374,7 @@ VEHICLE.Equipment = {
 							["Emergency.Warning"] = {
 								["MODE1"] = {},
 								["MODE2"] = {
-									Light = "SLOW"
+									DVI = "ON"
 								},
 								["MODE3"] = {
 									Light = "STAGE3:180"
@@ -325,7 +391,7 @@ VEHICLE.Equipment = {
 							["Emergency.Warning"] = {
 								["MODE1"] = {},
 								["MODE2"] = {
-									Light = "SLOW"
+									DVI = "ON"
 								},
 								["MODE3"] = {
 									Light = "STAGE3:180"
@@ -337,6 +403,38 @@ VEHICLE.Equipment = {
 				},
 			}
 		}
+	},
+	{
+		Category = "Rear Lighting",
+		Options = {
+            {
+				Option = "Soundoff Ford 96T",
+				Components = {
+					{
+						Component = "photon_sos_ford96t_oshi",
+						Position = Vector( 0, -110.4, 78.1 ),
+						Angles = Angle( 0, -90, 0 ),
+						Bones = {
+							["ford_96t_left"] = { Vector( 0, -20.9, 0 ), Angle( 0, -13.635, 0 ) },
+							["ford_96t_right"] = { Vector( 0, 20.9, 0 ), Angle( 0, 13.635, 0 ) },
+						},
+						Inputs = {
+							["Emergency.Warning"] = {
+								["MODE1"] = {
+									DVI = "ON"
+								},
+								["MODE2"] = {
+									DVI = "ON"
+								},
+								["MODE3"] = {
+									All = "FLASH"
+								}
+							},
+						},
+					},
+				},
+			},
+        }
 	},
 	{
 		Category = "Siren",
@@ -389,6 +487,9 @@ VEHICLE.Equipment = {
 		Options = {
 			{
 				Option = "Police Equipment",
+				SubMaterials = {
+					{ Id = 6, Material = "photon/common/blank" },
+				},
 				BodyGroups = {
 					{ BodyGroup = "foglights", Value = 1 },
 					{ BodyGroup = "console", Value = 2 },
@@ -409,6 +510,14 @@ VEHICLE.Equipment = {
 					},
 				},
 				Props = {
+					{
+						Model = "models/schmal/sgm_fpiu20_win.mdl",
+						Position = Vector(),
+						Angles = Angle(0, 0, 0),
+						SubMaterials = {
+							[1] = "rin/oshiumi_sheriff/explorer20/ocso_glass"
+						}
+					},
 					{
 						Model = "models/supermighty/photon/dashcam.mdl",
 						Position = Vector( 8.5, 23, 74 ),
@@ -431,19 +540,19 @@ VEHICLE.Equipment = {
 						RenderGroup = RENDERGROUP_OPAQUE,
 					},
 					{
-						Model = "models/schmal/antennas/antenna_1.mdl",
+						Model = "models/schmal/antenna_lojack.mdl",
 						Position = Vector( 0, -30.5, 86.15 ),
 						Angles = Angle( 0, 0, 1 ),
 						Scale = 1,
 					},
 					{
-						Model = "models/schmal/antennas/antenna_1.mdl",
+						Model = "models/schmal/antenna_lojack.mdl",
 						Position = Vector( -9.5, -50, 85.25 ),
 						Angles = Angle( -1, 0, 1.5 ),
 						Scale = 1,
 					},
 					{
-						Model = "models/schmal/antennas/antenna_1.mdl",
+						Model = "models/schmal/antenna_lojack.mdl",
 						Position = Vector( 9.5, -50, 85.25 ),
 						Angles = Angle( 1, 0, 1.5 ),
 						Scale = 1,
@@ -480,6 +589,37 @@ VEHICLE.Equipment = {
 				Option = "Steelies",
 				BodyGroups = {
 					{ BodyGroup = "hubcaps", Value = 1 },
+				},
+				Props = {
+					{
+						Name = "@wheels",
+						Model = "models/anemolis/vehicle_wheels/anemolis_cvpi10_beautyrings.mdl",
+						Position = Vector( 0, 0, 0 ),
+						Angles = Angle( 0, 0, 0 ),
+						Scale = 1,
+						Bones = {
+							["bone_wheel_front_left"] = {
+								Position = Vector( trimringx, 0, 0 ),
+								Angles = Angle( 0, 0, 0 ),
+								Follow = { Attachment = "wheel_fl" }
+							},
+							["bone_wheel_front_right"] = { 
+								Position = Vector( trimringx, 0, 0 ),
+								Angles = Angle( 0, 0, 0 ),
+								Follow = { Attachment = "wheel_fr" }
+							},
+							["bone_wheel_rear_left"] = { 
+								Position = Vector( trimringx, 0, 0 ),
+								Angles = Angle( 0, 0, 0 ),
+								Follow = { Attachment = "wheel_rl" }
+							},
+							["bone_wheel_rear_right"] = { 
+								Position = Vector( trimringx, 0, 0 ),
+								Angles = Angle( 0, 0, 0 ),
+								Follow = { Attachment = "wheel_rr" }
+							}
+						}
+					}	
 				},
 			},
 		}

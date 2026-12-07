@@ -421,19 +421,19 @@ VEHICLE.Equipment = {
 						},
 					},
 					{
-						Model = "models/schmal/antennas/antenna_1.mdl",
+						Model = "models/schmal/antenna_lojack.mdl",
 						Position = Vector( 0, -2, 91.8 ),
 						Angles = Angle( 0, 0, -1 ),
 						Scale = 1,
 					},
 					{
-						Model = "models/schmal/antennas/antenna_1.mdl",
+						Model = "models/schmal/antenna_lojack.mdl",
 						Position = Vector( -8.9, -20, 92 ),
 						Angles = Angle( -1, 0, 0 ),
 						Scale = 1,
 					},
 					{
-						Model = "models/schmal/antennas/antenna_1.mdl",
+						Model = "models/schmal/antenna_lojack.mdl",
 						Position = Vector( 8.9, -20, 92 ),
 						Angles = Angle( 1, 0, 0 ),
 						Scale = 1,

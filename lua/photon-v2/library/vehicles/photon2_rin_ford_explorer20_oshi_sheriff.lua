@@ -501,6 +501,9 @@ VEHICLE.Equipment = {
 		Options = {
 			{
 				Option = "Police Equipment",
+				SubMaterials = {
+					{ Id = 3, Material = "photon/common/blank" },
+				},
 				BodyGroups = {
 					{ BodyGroup = "foglights", Value = 1 },
 					{ BodyGroup = "console", Value = 1 },
@@ -523,6 +526,14 @@ VEHICLE.Equipment = {
 				},
 				Props = {
 					{
+						Model = "models/schmal/sgm_fpiu20_win.mdl",
+						Position = Vector(),
+						Angles = Angle(0, 0, 0),
+						SubMaterials = {
+							[1] = "rin/oshiumi_sheriff/explorer20/ocso_glass"
+						}
+					},
+					{
 						Model = "models/xenosprops/na_plate/na_plate_gov.mdl",
 						Position = Vector( 0, -126.67, 49 ),
 						Angles = Angle( -12, 270, 00 ),
@@ -538,19 +549,19 @@ VEHICLE.Equipment = {
 						Scale = 1
 					},
 					{
-						Model = "models/schmal/antennas/antenna_1.mdl",
+						Model = "models/schmal/antenna_lojack.mdl",
 						Position = Vector( 0, -30.5, 86.15 ),
 						Angles = Angle( 0, 0, 1 ),
 						Scale = 1,
 					},
 					{
-						Model = "models/schmal/antennas/antenna_1.mdl",
+						Model = "models/schmal/antenna_lojack.mdl",
 						Position = Vector( -9.5, -50, 85.25 ),
 						Angles = Angle( -1, 0, 1.5 ),
 						Scale = 1,
 					},
 					{
-						Model = "models/schmal/antennas/antenna_1.mdl",
+						Model = "models/schmal/antenna_lojack.mdl",
 						Position = Vector( 9.5, -50, 85.25 ),
 						Angles = Angle( 1, 0, 1.5 ),
 						Scale = 1,

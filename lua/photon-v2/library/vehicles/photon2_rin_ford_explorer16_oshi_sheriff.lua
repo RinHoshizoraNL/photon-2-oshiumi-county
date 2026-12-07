@@ -444,19 +444,19 @@ VEHICLE.Equipment = {
 						RenderGroup = RENDERGROUP_OPAQUE,
 					},
 					{
-						Model = "models/schmal/antennas/antenna_1.mdl",
+						Model = "models/schmal/antenna_lojack.mdl",
 						Position = Vector( 0, -30.5, 84.8 ),
 						Angles = Angle( 0, 0, 0 ),
 						Scale = 1,
 					},
 					{
-						Model = "models/schmal/antennas/antenna_1.mdl",
+						Model = "models/schmal/antenna_lojack.mdl",
 						Position = Vector( -9.5, -50, 84.9 ),
 						Angles = Angle( -1, 0, 0 ),
 						Scale = 1,
 					},
 					{
-						Model = "models/schmal/antennas/antenna_1.mdl",
+						Model = "models/schmal/antenna_lojack.mdl",
 						Position = Vector( 9.5, -50, 84.9 ),
 						Angles = Angle( 1, 0, 0 ),
 						Scale = 1,

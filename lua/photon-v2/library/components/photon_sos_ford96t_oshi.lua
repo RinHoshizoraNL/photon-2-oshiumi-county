@@ -68,6 +68,16 @@ COMPONENT.Segments = {
 			["SLOW"] = { 2,2,2,2,3,3,3,3 },
 		}
 	},
+	DVI = {
+		Frames = {
+			[0] = "[~B*0.5] 1 2 3 4 [~R*0.5] 5 6 7 8 9 10",
+			[1] = "5:~R 6:~R 7:~R 8:~R 9:~R 10:~R",
+			[2] = "1:~B 2:~B 3:~B 4:~B",
+		},
+		Sequences = {
+			["ON"] = sequence():Sequential(2, 1):Stretch(10),
+		}
+	},
 	Brake = {
 		Frames = {
 			[1] = "[R] 1 2 3 4 5 6 7 8 9 10"
