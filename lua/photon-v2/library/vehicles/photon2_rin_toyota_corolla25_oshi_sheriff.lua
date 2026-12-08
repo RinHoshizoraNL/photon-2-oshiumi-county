@@ -13,13 +13,7 @@ VEHICLE.Equipment = {
 		Category = "Livery",
 		Options = {
 			{
-				Option = "Parking Enforcement",
-				SubMaterials = {
-					{ Id = 21, Material = "rin/oshiumi_sheriff/corolla/parking" }
-				},
-			},
-			{
-				Option = "Auxiliary",
+				Option = "Citizen Patrol",
 				SubMaterials = {
 					{ Id = 21, Material = "rin/oshiumi_sheriff/corolla/auxiliary" }
 				},
