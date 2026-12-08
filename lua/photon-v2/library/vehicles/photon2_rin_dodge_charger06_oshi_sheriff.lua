@@ -360,6 +360,7 @@ VEHICLE.Equipment = {
 						Options = {
 							Pole = 0,
 							Base = -60,
+							Screen = "rin/oshiumi_sheriff/props/touchbook/winxp",
 						},
 						RenderGroup = RENDERGROUP_OPAQUE,
 					},

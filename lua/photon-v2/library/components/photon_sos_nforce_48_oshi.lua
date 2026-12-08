@@ -231,7 +231,7 @@ COMPONENT.Segments = {
 	},
 	WACBrake = {
 		Frames = {
-			[1] = "23 24"
+			[1] = "[R] 21 22"
 		},
 		Sequences = {
 			["BRAKE"] = { 1 }
