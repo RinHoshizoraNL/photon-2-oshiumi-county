@@ -578,6 +578,29 @@ VEHICLE.Equipment = {
 					}
 				},
 			},
+			{
+				Option = "2020",
+				Props = {
+					{
+						Model = "models/xenosprops/na_plate/na_plate_gov.mdl",
+						Position = Vector( 0, -126.7, 30 ),
+						Angles = Angle( -10, -90, 0 ),
+						Scale = 1,
+						SubMaterials = {
+							[1] = "rin/oshiumi_sheriff/props/plates/plate_civ_3",
+						},
+					},
+					{
+						Model = "models/xenosprops/na_plate/na_plate_gov.mdl",
+						Position = Vector( 0, 118.9, 23 ),
+						Angles = Angle( 0, 90, 0 ),
+						Scale = 0.97,
+						SubMaterials = {
+							[1] = "rin/oshiumi_sheriff/props/plates/plate_civ_3",
+						}
+					}
+				},
+			},
 		}
 	},
 	{

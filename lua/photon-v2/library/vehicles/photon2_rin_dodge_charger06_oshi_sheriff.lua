@@ -168,6 +168,57 @@ VEHICLE.Equipment = {
 		}
 	},
 	{
+		Category = "Hide-A-Way",
+		Options = {
+			{
+				Option = "Soundoff mPower",
+				Components = {
+					{
+						Name = "@hidaway",
+						Component = "photon_sos_intersector_surf",
+						Position = Vector( -32.7, 109, 28.3 ),
+						Angles = Angle( 2, 27, 0 ),
+						Scale = 0.65,
+						States = {
+							[1] = "W",
+						},
+						Segments = {
+							Light = {
+								Sequences = {
+									["STAGE3"] = sequence():QuadFlash( 1, 0 ):SetTiming( 1/30 ),
+								}
+							},
+						},
+						Inputs = {
+							["Emergency.Warning"] = {
+								["MODE1"] = {},
+								["MODE2"] = {},
+								["MODE3"] = {
+									Light = "STAGE3"
+								}
+							},
+						},
+						RenderGroup = RENDERGROUP_OPAQUE,
+					},
+					{
+						Inherit = "@hidaway",
+						Position = Vector( 32.7, 109, 28.3 ),
+						Angles = Angle( -2, -27, 0 ),
+						Inputs = {
+							["Emergency.Warning"] = {
+								["MODE1"] = {},
+								["MODE2"] = {},
+								["MODE3"] = {
+									Light = "STAGE3:180"
+								}
+							},
+						},
+					},
+				},
+			}
+		}
+	},
+	{
 		Category = "Lightbar",
 		Options = {
 			{
