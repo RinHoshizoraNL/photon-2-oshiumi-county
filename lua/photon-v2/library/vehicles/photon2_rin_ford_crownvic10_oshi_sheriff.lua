@@ -54,6 +54,20 @@ VEHICLE.Equipment = {
 				}
 			},
 			{
+				Option = "K-9 Unit",
+				SubMaterials = {
+					{ Id = 3, Material = "rin/oshiumi_sheriff/crownvic10/k9" }
+				},
+				Props = {
+					{
+						Inherit = "@front_plate",
+						SubMaterials = {
+							[1] = "rin/oshiumi_sheriff/props/plates/plate_credit",
+						}
+					}
+				}
+			},
+			{
 				Option = "Supervisor",
 				SubMaterials = {
 					{ Id = 3, Material = "rin/oshiumi_sheriff/crownvic10/supervisor" }
