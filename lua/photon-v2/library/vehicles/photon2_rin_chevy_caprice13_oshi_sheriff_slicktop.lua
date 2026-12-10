@@ -489,7 +489,7 @@ VEHICLE.Equipment = {
 					},
 					{
 						Model = "models/supermighty/photon/dashcam.mdl",
-						Position = Vector( 8.5, 10, 60.1 ),
+						Position = Vector( 8.5, 17.5, 57.1 ),
 						Angles = Angle( 0, 270, 0 ),
 						Scale = 1,
 						RenderGroup = RENDERGROUP_OPAQUE,

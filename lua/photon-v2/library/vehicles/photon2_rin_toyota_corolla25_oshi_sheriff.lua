@@ -160,7 +160,7 @@ VEHICLE.Equipment = {
 						Angles = Angle( 0, 90, 0 ),
 						Scale = 1,
 						SubMaterials = {
-							[1] = "rin/oshiumi_sheriff/props/plates/plate_credit",
+							[1] = "rin/oshiumi_sheriff/props/plates/plate_aux",
 						}
 					},
 					{

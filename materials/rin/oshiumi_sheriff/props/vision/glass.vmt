@@ -1,6 +1,0 @@
-"DecalModulate"
-{
-	"$basetexture" "rin/oshiumi_sheriff/props/vision/glass"
-	"$nocull" "1"
-	"$model" "1"
-}
