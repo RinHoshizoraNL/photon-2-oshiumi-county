@@ -357,6 +357,12 @@ VEHICLE.Equipment = {
 								["MODE2"] = {},
 								["MODE3"] = {},
 							},
+							["Emergency.ParkedWarning"] = {
+								["MODE3"] = {},
+							},
+							["Emergency.NightParkedWarning"] = {
+								["MODE3"] = {},
+							},
 						},
 						RenderGroup = RENDERGROUP_OPAQUE,
 					}

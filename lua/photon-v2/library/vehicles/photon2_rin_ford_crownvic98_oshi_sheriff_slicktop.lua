@@ -225,6 +225,11 @@ VEHICLE.Equipment = {
 						Position = Vector( -16, -77, 49 ),
 						Angles = Angle( 0, 180, 0 ),
 						Scale = 0.7,
+						Inputs = {
+							["Vehicle.Brake"] = {
+								["BRAKE"] = {}
+							},
+						},
 						RenderGroup = RENDERGROUP_OPAQUE,
 					},
 					{
@@ -232,6 +237,11 @@ VEHICLE.Equipment = {
 						Position = Vector( 16, -77, 49 ),
 						Angles = Angle( 0, 180, 0 ),
 						Scale = 0.7,
+						Inputs = {
+							["Vehicle.Brake"] = {
+								["BRAKE"] = {}
+							},
+						},
 						RenderGroup = RENDERGROUP_OPAQUE,
 					},
                 },

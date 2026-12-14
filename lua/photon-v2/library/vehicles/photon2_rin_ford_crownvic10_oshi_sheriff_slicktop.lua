@@ -326,14 +326,14 @@ VEHICLE.Equipment = {
 				Option = "Federal Signal Cudas",
 				Components = {
 					{
-						Component = "photon_fedsig_cuda_oshi",
+						Component = "photon_fedsig_cuda_oshi_no_brake",
 						Position = Vector( -22, -75, 49.75  ),
 						Angles = Angle( 0, 180, 0 ),
 						Scale = 1.1,
 						RenderGroup = RENDERGROUP_OPAQUE,
 					},
 					{
-						Component = "photon_fedsig_cuda_oshi",
+						Component = "photon_fedsig_cuda_oshi_no_brake",
 						Position = Vector( 22, -75, 49.75  ),
 						Angles = Angle( 0, 180, 0 ),
 						Scale = 1.1,

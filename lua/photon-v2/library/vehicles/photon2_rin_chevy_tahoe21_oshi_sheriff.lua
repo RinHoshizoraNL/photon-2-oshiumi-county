@@ -237,6 +237,55 @@ VEHICLE.Equipment = {
 		}
 	},
 	{
+		Category = "Bumper Lights",
+		Options = {
+			{
+				Option = "Soundoff mPower",
+				Components = {
+					{
+						Name = "@bumper_mpower",
+						Component = "photon_sos_mpf3",
+						Position = Vector( -35.6, 107, 33.5 ),
+						Angles = Angle( 3, 132, 5 ),
+						Scale = 1,
+						Segments = {
+							Light = {
+								Sequences = {
+									["STAGE3"] = sequence():QuadFlash( 1, 0 ):SetTiming( 1/20 ),
+								}
+							},
+							DVI = {
+								Frames = {
+									[0] = "[~R*0.5] 1",
+									[1] = "1:~R",
+								},
+								Sequences = {
+									["ON"] = sequence():Sequential(0, 1):Stretch(10),
+								}
+							},
+						},
+						Inputs = {
+							["Emergency.Warning"] = {
+								["MODE1"] = {},
+								["MODE2"] = {
+									DVI = "ON"
+								},
+								["MODE3"] = {
+									Light = "STAGE3"
+								}
+							},
+						},
+					},
+					{
+						Inherit = "@bumper_mpower",
+						Position = Vector( 35.6, 107, 33.5 ),
+						Angles = Angle( 3, 48, -5 ),
+					},
+				},
+			}
+		}
+	},
+	{
 		Category = "Mirror Lights",
 		Options = {
 			{
