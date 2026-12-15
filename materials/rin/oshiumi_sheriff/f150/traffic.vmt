@@ -1,6 +1,6 @@
 "VertexLitGeneric"
 {
-	"$basetexture" "rin/oshiumi_sheriff/mustang/highway"
+	"$basetexture" "rin/oshiumi_sheriff/f150/traffic"
     "$bumpmap" "sentry/shared/skin_nm"
 	
     "$envmap" "env_cubemap"
