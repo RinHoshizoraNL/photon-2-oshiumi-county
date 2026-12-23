@@ -17,7 +17,8 @@ VEHICLE.Equipment = {
 			{
 				Option = "Patrol",
 				SubMaterials = {
-					{ Id = 3, Material = "rin/oshiumi_sheriff/crownvic10/patrol" }
+					{ Id = 3, Material = "rin/oshiumi_sheriff/crownvic10/patrol" },
+					{ Id = 11, Material = "rin/oshiumi_sheriff/crownvic10/ocso_glass" },
 				},
 				Props = {
 					{
@@ -35,7 +36,8 @@ VEHICLE.Equipment = {
 			{
 				Option = "Highway Patrol",
 				SubMaterials = {
-					{ Id = 3, Material = "rin/oshiumi_sheriff/crownvic10/highway" }
+					{ Id = 3, Material = "rin/oshiumi_sheriff/crownvic10/highway" },
+					{ Id = 11, Material = "rin/oshiumi_sheriff/crownvic10/ocso_glass_hwy" }
 				},
 				Props = {
 					{
@@ -56,7 +58,8 @@ VEHICLE.Equipment = {
 			{
 				Option = "K-9 Unit",
 				SubMaterials = {
-					{ Id = 3, Material = "rin/oshiumi_sheriff/crownvic10/k9" }
+					{ Id = 3, Material = "rin/oshiumi_sheriff/crownvic10/k9" },
+					{ Id = 11, Material = "rin/oshiumi_sheriff/crownvic10/ocso_glass" }
 				},
 				Props = {
 					{
@@ -70,7 +73,8 @@ VEHICLE.Equipment = {
 			{
 				Option = "Supervisor",
 				SubMaterials = {
-					{ Id = 3, Material = "rin/oshiumi_sheriff/crownvic10/supervisor" }
+					{ Id = 3, Material = "rin/oshiumi_sheriff/crownvic10/supervisor" },
+					{ Id = 11, Material = "rin/oshiumi_sheriff/crownvic10/ocso_glass" }
 				},
 				Props = {
 					{
@@ -84,7 +88,8 @@ VEHICLE.Equipment = {
 			{
 				Option = "Command",
 				SubMaterials = {
-					{ Id = 3, Material = "rin/oshiumi_sheriff/crownvic10/command" }
+					{ Id = 3, Material = "rin/oshiumi_sheriff/crownvic10/command" },
+					{ Id = 11, Material = "rin/oshiumi_sheriff/crownvic10/ocso_glass" }
 				},
 				Props = {
 					{

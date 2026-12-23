@@ -334,6 +334,15 @@ VEHICLE.Equipment = {
                     { BodyGroup = "trim_fdoor", Value = 0 },
                     { BodyGroup = "trim_rdoor", Value = 0 },
 				},
+				Components = {
+					{
+						Component = "photon_whe_cencom_sapphire",
+						Position = Vector( -0.1, 5.7, 24.7 ),
+						Angles = Angle( 20.3, -90, 0 ),
+						Scale = 0.9,
+						RenderGroup = RENDERGROUP_OPAQUE,
+					}
+				},
 				Props = {
 					{
 						Model = "models/gandhi/props/nypd.mdl",

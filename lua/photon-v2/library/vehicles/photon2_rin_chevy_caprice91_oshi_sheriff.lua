@@ -305,19 +305,21 @@ VEHICLE.Equipment = {
 		Options = {
 			{
 				Option = "Police Equipment",
+				Components = {
+					{
+						Component = "photon_whe_cencom_sapphire",
+						Position = Vector( 0, 26.7, 33 ),
+						Angles = Angle( 80, 270, 0 ),
+						Scale = 0.9,
+						RenderGroup = RENDERGROUP_OPAQUE,
+					}
+				},
 				Props = {
 					{
 						Model = "models/supermighty/photon/dashcam.mdl",
 						Position = Vector( 7.5, 15, 51),
 						Angles = Angle( 0, 270, 0 ),
 						Scale = 1,
-						RenderGroup = RENDERGROUP_OPAQUE,
-					},
-					{
-						Model = "models/tdmcars/emergency/equipment/whelen_295slsa6.mdl",
-						Position = Vector( 0, 27.5, 33.5 ),
-						Angles = Angle( 80, 270, 0 ),
-						Scale = 1.2,
 						RenderGroup = RENDERGROUP_OPAQUE,
 					},
 					{

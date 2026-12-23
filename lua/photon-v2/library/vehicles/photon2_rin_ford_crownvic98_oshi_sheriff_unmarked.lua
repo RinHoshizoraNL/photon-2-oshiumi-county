@@ -464,6 +464,13 @@ VEHICLE.Equipment = {
 							Screen = "rin/oshiumi_sheriff/props/touchbook/winxp",
 						},
 						RenderGroup = RENDERGROUP_OPAQUE,
+					},
+					{
+						Component = "photon_whe_cencom_sapphire",
+						Position = Vector( -0.1, 4.1, 24.7 ),
+						Angles = Angle( 20.3, -90, 0 ),
+						Scale = 0.9,
+						RenderGroup = RENDERGROUP_OPAQUE,
 					}
 				},
 				Props = {
@@ -472,13 +479,6 @@ VEHICLE.Equipment = {
 						Position = Vector( 4.5, 19.5, 55.5),
 						Angles = Angle( 0, 270, 0 ),
 						Scale = 1,
-						RenderGroup = RENDERGROUP_OPAQUE,
-					},
-					{
-						Model = "models/tdmcars/emergency/equipment/whelen_295slsa6.mdl",
-						Position = Vector( 0, 4.6, 23.7 ),
-						Angles = Angle( 20, 270, 0 ),
-						Scale = 1.2,
 						RenderGroup = RENDERGROUP_OPAQUE,
 					},
 					{

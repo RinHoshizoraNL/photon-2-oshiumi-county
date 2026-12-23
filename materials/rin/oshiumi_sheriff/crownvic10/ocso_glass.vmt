@@ -1,0 +1,16 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "rin/oshiumi_sheriff/crownvic10/ocso_glass"
+	"$bumpmap"    "sentry/shared/glass_nm"
+	"$envmap" env_cubemap
+	"$translucent" 1
+                "$halflambert" 1
+	"$phong" "1" 
+	"$phongboost" "5" 
+	"$phongexponent" "55"
+	"$phongfresnelranges" "[1 3 1]"
+	"$envmaptint" "[0.5 0.5 0.5]"
+	"$envmapfresnel" "1"
+	"$color"	"[1 1 1]"
+ }
+

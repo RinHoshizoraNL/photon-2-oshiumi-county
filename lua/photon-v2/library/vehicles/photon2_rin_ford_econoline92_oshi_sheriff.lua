@@ -189,14 +189,16 @@ VEHICLE.Equipment = {
 				BodyGroups = {
 					{ BodyGroup = "partition", Value = 1 },
 				},
-                Props = {
+				Components = {
 					{
-						Model = "models/tdmcars/emergency/equipment/whelen_295slsa6.mdl",
-						Position = Vector( -2, 43, 61.5 ),
+						Component = "photon_whe_cencom_sapphire",
+						Position = Vector( -2, 42.5, 61 ),
 						Angles = Angle( 80, 268.5, 0 ),
-						Scale = 1.2,
+						Scale = 0.9,
 						RenderGroup = RENDERGROUP_OPAQUE,
-					},
+					}
+				},
+                Props = {
 					{
 						Model = "models/gandhi/props/radio.mdl",
 						Position = Vector( -3.7, 41.7, 54 ),

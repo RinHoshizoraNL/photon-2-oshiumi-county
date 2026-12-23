@@ -15,7 +15,8 @@ VEHICLE.Equipment = {
 			{
 				Option = "Patrol",
 				SubMaterials = {
-					{ Id = 3, Material = "rin/oshiumi_sheriff/crownvic10/auxiliary" }
+					{ Id = 3, Material = "rin/oshiumi_sheriff/crownvic10/auxiliary" },
+					{ Id = 11, Material = "rin/oshiumi_sheriff/crownvic10/ocso_glass" }
 				},
 				Props = {
 					{
@@ -273,7 +274,7 @@ VEHICLE.Equipment = {
 					{ BodyGroup = "spotlight_l", Value = 1 },
 					{ BodyGroup = "spotlight_r", Value = 1 },
 					{ BodyGroup = "windowbars", Value = 1 },
-					{ BodyGroup = "grille", Value = 0 },
+					{ BodyGroup = "grille", Value = 3 },
 					{ BodyGroup = "doortrim", Value = 5 },
 					{ BodyGroup = "reartrim", Value = 0 },
 					{ BodyGroup = "handles", Value = 0 },

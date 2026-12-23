@@ -545,6 +545,34 @@ VEHICLE.Equipment = {
 						Angles = Angle( 0, 90, 0 ),
 						Scale = 1,
 					},
+					{
+						Model = "models/sentry/props/setina_partition_cvpi.mdl",
+						Position = Vector( 0, -92, 13),
+						Angles = Angle( 0, 180, 0 ),
+						Scale = Vector(1, 1, 1.1),
+						RenderGroup = RENDERGROUP_OPAQUE,
+					},
+					{
+						Model = "models/anm_trunk_locker/anm_trunk_locker_3.mdl",
+						Position = Vector( 0, -76, 59),
+						Angles = Angle( 0, -90, 0 ),
+						Scale = Vector(0.7, 0.55, 0.8),
+						RenderGroup = RENDERGROUP_OPAQUE,
+					},
+					{
+						Model = "models/props_junk/TrafficCone001a.mdl",
+						Position = Vector( -14, -110, 46 ),
+						Angles = Angle( 0, 10, -1 ),
+						Scale = 1,
+						RenderGroup = RENDERGROUP_OPAQUE,
+					},
+					{
+						Model = "models/props_junk/TrafficCone001a.mdl",
+						Position = Vector( -14, -110, 47 ),
+						Angles = Angle( 0, -5, -1 ),
+						Scale = 1,
+						RenderGroup = RENDERGROUP_OPAQUE,
+					},
 				}
 			}
 		}

@@ -609,6 +609,47 @@ VEHICLE.Equipment = {
 							[0] = "sentry/13caprice/black",
 						},
 					},
+					{
+						Model = "models/sentry/props/setina_partition_cvpi.mdl",
+						Position = Vector( 0, -92, 17),
+						Angles = Angle( 0, 180, 0 ),
+						Scale = Vector(0.89, 1, 1.1),
+						RenderGroup = RENDERGROUP_OPAQUE,
+					},
+					{
+						Model = "models/anm_trunk_locker/anm_trunk_locker_3.mdl",
+						Position = Vector( 0, -75, 59),
+						Angles = Angle( 0, -90, 0 ),
+						Scale = Vector(0.7, 0.6, 0.9),
+						RenderGroup = RENDERGROUP_OPAQUE,
+					},
+					{
+						Model = "models/props_junk/TrafficCone001a.mdl",
+						Position = Vector( -16, -105, 40.7 ),
+						Angles = Angle( 0, 10, -1 ),
+						Scale = 1,
+						RenderGroup = RENDERGROUP_OPAQUE,
+					},
+					{
+						Model = "models/props_junk/TrafficCone001a.mdl",
+						Position = Vector( -16, -105, 41.7 ),
+						Angles = Angle( 0, -5, -1 ),
+						Scale = 1,
+						RenderGroup = RENDERGROUP_OPAQUE,
+					},
+					{
+						Model = "models/anm_m4a1/anm_m4a1.mdl",
+						Position = Vector( 0, -105, 30.8 ),
+						Angles = Angle( 0, 150, 90 ),
+						Scale = 1,
+						RenderGroup = RENDERGROUP_OPAQUE,
+					},
+					{
+						Model = "models/anm_trailer_hitch_receiver/anm_reese_trailer_receiver.mdl",
+						Position = Vector( 0, -130, 11.5 ),
+						Angles = Angle( 0, 270, 0 ),
+						Scale = 1,
+					},
 				}
 			}
 		}
