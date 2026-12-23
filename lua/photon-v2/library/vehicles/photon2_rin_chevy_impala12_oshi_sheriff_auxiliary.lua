@@ -156,6 +156,15 @@ VEHICLE.Equipment = {
 					{ BodyGroup = "Front Door Trim", Value = 1 },
 					{ BodyGroup = "Rear Door Trim", Value = 1 }
 				},
+				Components = {
+					{
+						Component = "photon_fedsig_scsb",
+						Position = Vector( 0, 12, 29 ),
+						Angles = Angle( 20, 270, 0 ),
+						Scale = 1,
+						RenderGroup = RENDERGROUP_OPAQUE,
+					}
+                },
 				Props = {
 					{
 						Model = "models/sentry/props/procopper_cvpi.mdl",

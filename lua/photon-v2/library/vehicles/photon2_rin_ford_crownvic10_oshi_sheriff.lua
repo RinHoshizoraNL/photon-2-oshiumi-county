@@ -390,6 +390,13 @@ VEHICLE.Equipment = {
 							Screen = "rin/oshiumi_sheriff/props/touchbook/win7",
 						},
 						RenderGroup = RENDERGROUP_OPAQUE,
+					},
+					{
+						Component = "photon_fedsig_scsb",
+						Position = Vector( 0, 4.1, 25 ),
+						Angles = Angle( 20, 270, 0 ),
+						Scale = 1,
+						RenderGroup = RENDERGROUP_OPAQUE,
 					}
 				},
 				Props = {
@@ -398,13 +405,6 @@ VEHICLE.Equipment = {
 						Position = Vector( 7.5, 13.8, 58.55),
 						Angles = Angle( 0, 270, 0 ),
 						Scale = 1,
-						RenderGroup = RENDERGROUP_OPAQUE,
-					},
-					{
-						Model = "models/gandhi/props/vision.mdl",
-						Position = Vector( 0, 4.1, 25 ),
-						Angles = Angle( 20, 270, 0 ),
-						Scale = 0.8,
 						RenderGroup = RENDERGROUP_OPAQUE,
 					},
 					{

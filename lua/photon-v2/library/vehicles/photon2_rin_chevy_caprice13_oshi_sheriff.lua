@@ -452,6 +452,13 @@ VEHICLE.Equipment = {
 						Angles = Angle( 2, 90, 180 ),
 						Scale = 1,
 						RenderGroup = RENDERGROUP_OPAQUE
+					},
+					{
+						Component = "photon_sos_nergy",
+						Position = Vector( 0.1, 2, 27 ),
+						Angles = Angle( 5, 270, 0 ),
+						Scale = 0.9,
+						RenderGroup = RENDERGROUP_OPAQUE
 					}
 				},
 				Props = {
@@ -476,13 +483,6 @@ VEHICLE.Equipment = {
 						Position = Vector( 0, 8, 27 ),
 						Angles = Angle( 185, 270, 0 ),
 						Scale = 0.34,
-						RenderGroup = RENDERGROUP_OPAQUE,
-					},
-					{
-						Model = "models/sentry/props/sosnergy.mdl",
-						Position = Vector( 0.1, 2, 27 ),
-						Angles = Angle( 5, 270, 0 ),
-						Scale = 0.9,
 						RenderGroup = RENDERGROUP_OPAQUE,
 					},
 					{

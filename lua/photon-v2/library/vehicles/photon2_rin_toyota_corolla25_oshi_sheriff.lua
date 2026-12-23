@@ -120,6 +120,15 @@ VEHICLE.Equipment = {
 				SubMaterials = {
 					{ Id = 25, Material = "sentry/25corollahb/rim2" }
 				},
+				Components = {
+					{
+						Component = "photon_sos_nergy",
+						Position = Vector( 0.5, 17, 44 ),
+						Angles = Angle( 70, 270, 0 ),
+						Scale = 1,
+						RenderGroup = RENDERGROUP_OPAQUE
+					}
+				},
 				Props = {
 					{
 						Model = "models/supermighty/photon/dashcam.mdl",
@@ -133,13 +142,6 @@ VEHICLE.Equipment = {
 						Position = Vector( 0, 22, 33 ),
 						Angles = Angle( 260, 270, 0 ),
 						Scale = 0.34,
-						RenderGroup = RENDERGROUP_OPAQUE,
-					},
-					{
-						Model = "models/sentry/props/sosnergy.mdl",
-						Position = Vector( 0.5, 17, 44 ),
-						Angles = Angle( 70, 270, 0 ),
-						Scale = 1,
 						RenderGroup = RENDERGROUP_OPAQUE,
 					},
 					{

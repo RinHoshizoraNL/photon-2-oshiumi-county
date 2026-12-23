@@ -206,6 +206,15 @@ VEHICLE.Equipment = {
 					{ BodyGroup = "mirrors", Value = 0 },
 					{ BodyGroup = "towbar", Value = 1 },
 				},
+				Components = {
+					{
+						Component = "photon_sos_nergy",
+						Position = Vector( 0.5, 50.5, 67.8 ),
+						Angles = Angle( 70, 270, 0 ),
+						Scale = 1,
+						RenderGroup = RENDERGROUP_OPAQUE
+					}
+				},
 				Props = {
 					{
 						Model = "models/supermighty/photon/dashcam.mdl",

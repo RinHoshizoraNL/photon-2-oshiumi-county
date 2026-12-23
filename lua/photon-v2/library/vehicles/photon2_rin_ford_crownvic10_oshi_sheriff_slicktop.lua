@@ -470,6 +470,13 @@ VEHICLE.Equipment = {
 							Screen = "rin/oshiumi_sheriff/props/touchbook/win7",
 						},
 						RenderGroup = RENDERGROUP_OPAQUE,
+					},
+					{
+						Component = "photon_fedsig_scsb",
+						Position = Vector( 0, 4.1, 25 ),
+						Angles = Angle( 20, 270, 0 ),
+						Scale = 1,
+						RenderGroup = RENDERGROUP_OPAQUE,
 					}
 				},
 				Props = {
@@ -477,13 +484,6 @@ VEHICLE.Equipment = {
 						Model = "models/supermighty/photon/dashcam.mdl",
 						Position = Vector( 4.5, 19.5, 55.5),
 						Angles = Angle( 0, 270, 0 ),
-						Scale = 1,
-						RenderGroup = RENDERGROUP_OPAQUE,
-					},
-					{
-						Model = "models/photon_ex/controllers/fedsig_scsb.mdl",
-						Position = Vector( 0, 4.1, 25 ),
-						Angles = Angle( 20, 270, 0 ),
 						Scale = 1,
 						RenderGroup = RENDERGROUP_OPAQUE,
 					},

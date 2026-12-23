@@ -506,6 +506,13 @@ VEHICLE.Equipment = {
 							Screen = "rin/oshiumi_sheriff/props/touchbook/win11",
 						},
 						RenderGroup = RENDERGROUP_OPAQUE,
+					},
+					{
+						Component = "photon_sos_nergy",
+						Position = Vector( 0, 28, 46.2 ),
+						Angles = Angle( 32, 270, 0 ),
+						Scale = 0.9,
+						RenderGroup = RENDERGROUP_OPAQUE
 					}
 				},
 				Props = {

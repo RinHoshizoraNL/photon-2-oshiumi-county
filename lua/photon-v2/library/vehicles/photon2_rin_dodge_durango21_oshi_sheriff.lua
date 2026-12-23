@@ -475,6 +475,13 @@ VEHICLE.Equipment = {
 							Screen = "rin/oshiumi_sheriff/props/touchbook/win11",
 						},
 						RenderGroup = RENDERGROUP_OPAQUE,
+					},
+					{
+						Component = "photon_sos_nergy",
+						Position = Vector( 0, 16.5, 40 ),
+						Angles = Angle( 25, 270, 0 ),
+						Scale = 1,
+						RenderGroup = RENDERGROUP_OPAQUE
 					}
 				},
 				Props = {
@@ -497,13 +504,6 @@ VEHICLE.Equipment = {
 						Position = Vector( 0, 11.4, 37 ),
 						Angles = Angle( 205, 270, 0 ),
 						Scale = 0.35,
-						RenderGroup = RENDERGROUP_OPAQUE,
-					},
-					{
-						Model = "models/sentry/props/sosnergy.mdl",
-						Position = Vector( 0, 16.5, 40 ),
-						Angles = Angle( 25, 270, 0 ),
-						Scale = 1,
 						RenderGroup = RENDERGROUP_OPAQUE,
 					},
 					{

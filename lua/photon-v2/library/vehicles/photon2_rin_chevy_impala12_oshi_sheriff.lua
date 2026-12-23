@@ -297,6 +297,13 @@ VEHICLE.Equipment = {
 						},
 						RenderGroup = RENDERGROUP_OPAQUE,
 					},
+					{
+						Component = "photon_fedsig_scsb",
+						Position = Vector( 0, 12, 29 ),
+						Angles = Angle( 20, 270, 0 ),
+						Scale = 1,
+						RenderGroup = RENDERGROUP_OPAQUE,
+					}
                 },
                 BodyGroups = {
 					{ BodyGroup = "Trunk Trim", Value = 0 },
@@ -323,13 +330,6 @@ VEHICLE.Equipment = {
 						Position = Vector( 8.5, 25, 65),
 						Angles = Angle( 0, 270, 0 ),
 						Scale = 1,
-						RenderGroup = RENDERGROUP_OPAQUE,
-					},
-					{
-						Model = "models/gandhi/props/vision.mdl",
-						Position = Vector( 0, 12, 29 ),
-						Angles = Angle( 20, 270, 0 ),
-						Scale = 0.8,
 						RenderGroup = RENDERGROUP_OPAQUE,
 					},
 					{

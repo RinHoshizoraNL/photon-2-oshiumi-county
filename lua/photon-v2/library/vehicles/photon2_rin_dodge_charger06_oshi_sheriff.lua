@@ -415,6 +415,13 @@ VEHICLE.Equipment = {
 						},
 						RenderGroup = RENDERGROUP_OPAQUE,
 					},
+					{
+						Component = "photon_fedsig_scsb",
+						Position = Vector( 0, 8, 25 ),
+						Angles = Angle( 20, 270, 0 ),
+						Scale = 1,
+						RenderGroup = RENDERGROUP_OPAQUE,
+					}
 				},
 				SubMaterials = {
 					{ Id = 3, Material = "photon/common/blank" },
@@ -428,13 +435,6 @@ VEHICLE.Equipment = {
 						RenderGroup = RENDERGROUP_OPAQUE,
 					},
                     {
-						Model = "models/gandhi/props/vision.mdl",
-						Position = Vector( 0, 8, 25 ),
-						Angles = Angle( 20, 270, 0 ),
-						Scale = 0.8,
-						RenderGroup = RENDERGROUP_OPAQUE,
-					},
-					{
 						Model = "models/gandhi/props/radio.mdl",
 						Position = Vector( 0, 16.9, 28 ),
 						Angles = Angle( 200, 270, 0 ),
